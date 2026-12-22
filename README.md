@@ -1,2 +1,20 @@
-# daily-ai-tool-picks
-Daily curated AI agents, useful websites, and everyday open-source tools — explained in plain English
+# Daily AI & Useful Tools Picks
+
+A **daily, plain-English guide** to trending **AI agents**, **useful websites**, and **free open-source software** — curated for everyday people, not just developers.
+
+Every digest includes:
+- Plain-English summaries of the best permissive-license (`MIT`, `Apache-2.0`, `BSD-*`, `ISC`) GitHub finds
+- **Alternate-day Spotlights:**
+  - **Even days:** *Create Spotlight* — practical, copy-paste blueprints or mini-tools anyone can use immediately
+  - **Odd days:** *Fork Pick Spotlight* — one standout open-source tool worth forking or trying
+- **Instagram Promo Kit:** ready-to-use hooks, captions, carousel/Reel outlines, and hashtags
+
+---
+
+## Daily Digests
+
+- [2026-12-22 — Create Spotlight: Everyday AI Agent Prompt Pack + 5 Free Trending Tools](./digests/2026-12-22.md)
+
+---
+
+*Updated daily at 9:00 AM IST (`Asia/Kolkata`). Always public. Deduplication tracked in [`seen_repos.json`](./seen_repos.json).*
