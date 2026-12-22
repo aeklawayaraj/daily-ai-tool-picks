@@ -1,0 +1,34 @@
+{
+    "seen":  [
+                 {
+                     "date":  "2026-12-22",
+                     "full_name":  "career-ops-hq/career-ops",
+                     "license":  "MIT",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-22",
+                     "full_name":  "hugohe3/ppt-master",
+                     "license":  "MIT",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-22",
+                     "full_name":  "excalidraw/excalidraw",
+                     "license":  "MIT",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-22",
+                     "full_name":  "files-community/Files",
+                     "license":  "MIT",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-22",
+                     "full_name":  "nexu-io/opentv",
+                     "license":  "Apache-2.0",
+                     "spotlight":  false
+                 }
+             ]
+}
