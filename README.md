@@ -13,6 +13,7 @@ Every digest includes:
 
 ## Daily Digests
 
+- [2026-12-23 — Fork Pick Spotlight: Opensky (Voice & Screen AI) + 4 Free Trending Tools](./digests/2026-12-23.md)
 - [2026-12-22 — Create Spotlight: Everyday AI Agent Prompt Pack + 5 Free Trending Tools](./digests/2026-12-22.md)
 
 ---
