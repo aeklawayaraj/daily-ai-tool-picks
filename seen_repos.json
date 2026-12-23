@@ -29,6 +29,36 @@
                      "full_name":  "nexu-io/opentv",
                      "license":  "Apache-2.0",
                      "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-23",
+                     "full_name":  "walidboulanouar/freefall",
+                     "license":  "MIT",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-23",
+                     "full_name":  "gary23w/f-ck_data_brokers",
+                     "license":  "MIT",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-23",
+                     "full_name":  "saadkamal/opensky",
+                     "license":  "MIT",
+                     "spotlight":  true
+                 },
+                 {
+                     "date":  "2026-12-23",
+                     "full_name":  "codeWithNitish01/OpenUltron",
+                     "license":  "Apache-2.0",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-23",
+                     "full_name":  "Rover1218/PixelPerch",
+                     "license":  "MIT",
+                     "spotlight":  false
                  }
              ]
 }
