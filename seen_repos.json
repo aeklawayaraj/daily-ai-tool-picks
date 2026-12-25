@@ -89,6 +89,36 @@
                      "full_name":  "Papeliz/Papeliz-App",
                      "license":  "MIT",
                      "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-25",
+                     "full_name":  "zhouxiaoka/autoclip",
+                     "license":  "MIT",
+                     "spotlight":  true
+                 },
+                 {
+                     "date":  "2026-12-25",
+                     "full_name":  "nexu-io/open-design",
+                     "license":  "Apache-2.0",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-25",
+                     "full_name":  "super-productivity/super-productivity",
+                     "license":  "MIT",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-25",
+                     "full_name":  "51bodila/all-uncensored-ai",
+                     "license":  "MIT",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2026-12-25",
+                     "full_name":  "ACE-Music/ACE-Music-V1-Flash",
+                     "license":  "Apache-2.0",
+                     "spotlight":  false
                  }
              ]
 }
