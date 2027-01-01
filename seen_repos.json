@@ -119,6 +119,36 @@
                      "full_name":  "ACE-Music/ACE-Music-V1-Flash",
                      "license":  "Apache-2.0",
                      "spotlight":  false
+                 },
+                 {
+                     "date":  "2027-01-01",
+                     "full_name":  "gelenmedya/rustyfiles",
+                     "license":  "MIT",
+                     "spotlight":  true
+                 },
+                 {
+                     "date":  "2027-01-01",
+                     "full_name":  "heygen-com/hyperframes",
+                     "license":  "Apache-2.0",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2027-01-01",
+                     "full_name":  "usememos/memos",
+                     "license":  "MIT",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2027-01-01",
+                     "full_name":  "HKUDS/Game-Anything",
+                     "license":  "MIT",
+                     "spotlight":  false
+                 },
+                 {
+                     "date":  "2027-01-01",
+                     "full_name":  "azakhary/humanoit",
+                     "license":  "MIT",
+                     "spotlight":  false
                  }
              ]
 }
